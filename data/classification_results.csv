@@ -1,0 +1,11 @@
+Model,Threshold,Train Acc,Test Acc,Train Recall,Test Recall,Test Precision,Train F1,Test F1,Test ROC-AUC,Test PR-AUC
+Baseline: always predict 0,0.5,0.868,0.868,0.0,0.0,0.0,0.0,0.0,0.5,0.132
+GaussianNB (default),0.5,0.805,0.802,0.133,0.113,0.156,0.152,0.131,0.54,0.144
+GaussianNB (var_smoothing=0.01),0.5,0.804,0.798,0.142,0.113,0.15,0.161,0.129,0.541,0.146
+"KNN (default, k=5)",0.5,0.873,0.853,0.103,0.019,0.128,0.177,0.034,0.529,0.142
+GaussianNB tuned (thr 0.5),0.5,0.868,0.868,0.0,0.0,0.0,0.0,0.0,0.571,0.163
+GaussianNB tuned + threshold,0.127,0.577,0.578,0.485,0.506,0.158,0.233,0.241,0.571,0.163
+KNN tuned (thr 0.5),0.5,1.0,0.845,1.0,0.043,0.167,1.0,0.068,0.514,0.142
+KNN tuned + threshold,0.181,1.0,0.612,1.0,0.339,0.13,1.0,0.188,0.514,0.142
+BernoulliNB on binned data,0.5,0.868,0.868,0.002,0.0,0.0,0.004,0.0,0.592,0.172
+BernoulliNB + threshold,0.132,0.527,0.53,0.6,0.619,0.163,0.251,0.258,0.592,0.172

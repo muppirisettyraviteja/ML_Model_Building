@@ -1,0 +1,191 @@
+,Column A,Column B,Test,Statistic,p-value,Strength
+0,Marketing expense,Production expense,Spearman Correlation,0.7355,0.0,Strong
+1,Marketing expense,Multiplex coverage,Spearman Correlation,-0.8215,0.0,Strong
+2,Marketing expense,Budget,Spearman Correlation,-0.3091,0.0,Moderate
+3,Marketing expense,Movie_length,Spearman Correlation,0.7041,0.0,Strong
+4,Marketing expense,Lead_ Actor_Rating,Spearman Correlation,0.7474,0.0,Strong
+5,Marketing expense,Lead_Actress_rating,Spearman Correlation,0.7445,0.0,Strong
+6,Marketing expense,Director_rating,Spearman Correlation,0.7474,0.0,Strong
+7,Marketing expense,Producer_rating,Spearman Correlation,0.7329,0.0,Strong
+8,Marketing expense,Critic_rating,Spearman Correlation,-0.2823,0.0,Weak
+9,Marketing expense,Trailer_views,Spearman Correlation,-0.6132,0.0,Moderate
+10,Marketing expense,Time_taken,Spearman Correlation,,,Strong
+11,Marketing expense,Twitter_hastags,Spearman Correlation,-0.0349,0.4338,Weak
+12,Marketing expense,Avg_age_actors,Spearman Correlation,0.087,0.0504,Weak
+13,Marketing expense,Num_multiplex,Spearman Correlation,0.7423,0.0,Strong
+14,Marketing expense,Collection,Spearman Correlation,-0.563,0.0,Moderate
+15,Marketing expense,Start_Tech_Oscar,Spearman Correlation,0.0662,0.1373,Weak
+16,Production expense,Multiplex coverage,Spearman Correlation,-0.7912,0.0,Strong
+17,Production expense,Budget,Spearman Correlation,-0.4153,0.0,Moderate
+18,Production expense,Movie_length,Spearman Correlation,0.6795,0.0,Moderate
+19,Production expense,Lead_ Actor_Rating,Spearman Correlation,0.7544,0.0,Strong
+20,Production expense,Lead_Actress_rating,Spearman Correlation,0.7577,0.0,Strong
+21,Production expense,Director_rating,Spearman Correlation,0.7546,0.0,Strong
+22,Production expense,Producer_rating,Spearman Correlation,0.7538,0.0,Strong
+23,Production expense,Critic_rating,Spearman Correlation,-0.262,0.0,Weak
+24,Production expense,Trailer_views,Spearman Correlation,-0.624,0.0,Moderate
+25,Production expense,Time_taken,Spearman Correlation,,,Strong
+26,Production expense,Twitter_hastags,Spearman Correlation,-0.1004,0.0239,Weak
+27,Production expense,Avg_age_actors,Spearman Correlation,0.0477,0.2843,Weak
+28,Production expense,Num_multiplex,Spearman Correlation,0.7223,0.0,Strong
+29,Production expense,Collection,Spearman Correlation,-0.58,0.0,Moderate
+30,Production expense,Start_Tech_Oscar,Spearman Correlation,-0.0224,0.6158,Weak
+31,Multiplex coverage,Budget,Spearman Correlation,0.3103,0.0,Moderate
+32,Multiplex coverage,Movie_length,Spearman Correlation,-0.7952,0.0,Strong
+33,Multiplex coverage,Lead_ Actor_Rating,Spearman Correlation,-0.8789,0.0,Strong
+34,Multiplex coverage,Lead_Actress_rating,Spearman Correlation,-0.8804,0.0,Strong
+35,Multiplex coverage,Director_rating,Spearman Correlation,-0.8803,0.0,Strong
+36,Multiplex coverage,Producer_rating,Spearman Correlation,-0.8716,0.0,Strong
+37,Multiplex coverage,Critic_rating,Spearman Correlation,0.2373,0.0,Weak
+38,Multiplex coverage,Trailer_views,Spearman Correlation,0.6292,0.0,Moderate
+39,Multiplex coverage,Time_taken,Spearman Correlation,,,Strong
+40,Multiplex coverage,Twitter_hastags,Spearman Correlation,0.0442,0.3212,Weak
+41,Multiplex coverage,Avg_age_actors,Spearman Correlation,-0.0832,0.0614,Weak
+42,Multiplex coverage,Num_multiplex,Spearman Correlation,-0.9037,0.0,Strong
+43,Multiplex coverage,Collection,Spearman Correlation,0.5659,0.0,Moderate
+44,Multiplex coverage,Start_Tech_Oscar,Spearman Correlation,0.009,0.8403,Weak
+45,Budget,Movie_length,Spearman Correlation,-0.2781,0.0,Weak
+46,Budget,Lead_ Actor_Rating,Spearman Correlation,-0.2633,0.0,Weak
+47,Budget,Lead_Actress_rating,Spearman Correlation,-0.2593,0.0,Weak
+48,Budget,Director_rating,Spearman Correlation,-0.2577,0.0,Weak
+49,Budget,Producer_rating,Spearman Correlation,-0.2633,0.0,Weak
+50,Budget,Critic_rating,Spearman Correlation,0.2082,0.0,Weak
+51,Budget,Trailer_views,Spearman Correlation,0.6218,0.0,Moderate
+52,Budget,Time_taken,Spearman Correlation,,,Strong
+53,Budget,Twitter_hastags,Spearman Correlation,0.0657,0.1399,Weak
+54,Budget,Avg_age_actors,Spearman Correlation,-0.0498,0.2632,Weak
+55,Budget,Num_multiplex,Spearman Correlation,-0.3,0.0,Weak
+56,Budget,Collection,Spearman Correlation,0.6351,0.0,Moderate
+57,Budget,Start_Tech_Oscar,Spearman Correlation,-0.0562,0.207,Weak
+58,Movie_length,Lead_ Actor_Rating,Spearman Correlation,0.8,0.0,Strong
+59,Movie_length,Lead_Actress_rating,Spearman Correlation,0.798,0.0,Strong
+60,Movie_length,Director_rating,Spearman Correlation,0.7997,0.0,Strong
+61,Movie_length,Producer_rating,Spearman Correlation,0.7977,0.0,Strong
+62,Movie_length,Critic_rating,Spearman Correlation,-0.232,0.0,Weak
+63,Movie_length,Trailer_views,Spearman Correlation,-0.6483,0.0,Moderate
+64,Movie_length,Time_taken,Spearman Correlation,,,Strong
+65,Movie_length,Twitter_hastags,Spearman Correlation,-0.0604,0.1751,Weak
+66,Movie_length,Avg_age_actors,Spearman Correlation,0.0895,0.0442,Weak
+67,Movie_length,Num_multiplex,Spearman Correlation,0.7171,0.0,Strong
+68,Movie_length,Collection,Spearman Correlation,-0.5517,0.0,Moderate
+69,Movie_length,Start_Tech_Oscar,Spearman Correlation,0.0285,0.523,Weak
+70,Lead_ Actor_Rating,Lead_Actress_rating,Spearman Correlation,0.9954,0.0,Strong
+71,Lead_ Actor_Rating,Director_rating,Spearman Correlation,0.9948,0.0,Strong
+72,Lead_ Actor_Rating,Producer_rating,Spearman Correlation,0.9864,0.0,Strong
+73,Lead_ Actor_Rating,Critic_rating,Spearman Correlation,-0.186,0.0,Weak
+74,Lead_ Actor_Rating,Trailer_views,Spearman Correlation,-0.5643,0.0,Moderate
+75,Lead_ Actor_Rating,Time_taken,Spearman Correlation,,,Strong
+76,Lead_ Actor_Rating,Twitter_hastags,Spearman Correlation,-0.0344,0.4396,Weak
+77,Lead_ Actor_Rating,Avg_age_actors,Spearman Correlation,0.0757,0.0888,Weak
+78,Lead_ Actor_Rating,Num_multiplex,Spearman Correlation,0.7946,0.0,Strong
+79,Lead_ Actor_Rating,Collection,Spearman Correlation,-0.4456,0.0,Moderate
+80,Lead_ Actor_Rating,Start_Tech_Oscar,Spearman Correlation,0.0058,0.8962,Weak
+81,Lead_Actress_rating,Director_rating,Spearman Correlation,0.9955,0.0,Strong
+82,Lead_Actress_rating,Producer_rating,Spearman Correlation,0.9861,0.0,Strong
+83,Lead_Actress_rating,Critic_rating,Spearman Correlation,-0.1834,0.0,Weak
+84,Lead_Actress_rating,Trailer_views,Spearman Correlation,-0.5624,0.0,Moderate
+85,Lead_Actress_rating,Time_taken,Spearman Correlation,,,Strong
+86,Lead_Actress_rating,Twitter_hastags,Spearman Correlation,-0.0387,0.3852,Weak
+87,Lead_Actress_rating,Avg_age_actors,Spearman Correlation,0.0763,0.0866,Weak
+88,Lead_Actress_rating,Num_multiplex,Spearman Correlation,0.7979,0.0,Strong
+89,Lead_Actress_rating,Collection,Spearman Correlation,-0.4461,0.0,Moderate
+90,Lead_Actress_rating,Start_Tech_Oscar,Spearman Correlation,-0.0032,0.9422,Weak
+91,Director_rating,Producer_rating,Spearman Correlation,0.9862,0.0,Strong
+92,Director_rating,Critic_rating,Spearman Correlation,-0.1847,0.0,Weak
+93,Director_rating,Trailer_views,Spearman Correlation,-0.5605,0.0,Moderate
+94,Director_rating,Time_taken,Spearman Correlation,,,Strong
+95,Director_rating,Twitter_hastags,Spearman Correlation,-0.0422,0.3439,Weak
+96,Director_rating,Avg_age_actors,Spearman Correlation,0.0846,0.0571,Weak
+97,Director_rating,Num_multiplex,Spearman Correlation,0.7985,0.0,Strong
+98,Director_rating,Collection,Spearman Correlation,-0.4425,0.0,Moderate
+99,Director_rating,Start_Tech_Oscar,Spearman Correlation,0.0041,0.9259,Weak
+100,Producer_rating,Critic_rating,Spearman Correlation,-0.1843,0.0,Weak
+101,Producer_rating,Trailer_views,Spearman Correlation,-0.5603,0.0,Moderate
+102,Producer_rating,Time_taken,Spearman Correlation,,,Strong
+103,Producer_rating,Twitter_hastags,Spearman Correlation,-0.0498,0.2632,Weak
+104,Producer_rating,Avg_age_actors,Spearman Correlation,0.0661,0.1373,Weak
+105,Producer_rating,Num_multiplex,Spearman Correlation,0.7894,0.0,Strong
+106,Producer_rating,Collection,Spearman Correlation,-0.4437,0.0,Moderate
+107,Producer_rating,Start_Tech_Oscar,Spearman Correlation,-0.0076,0.864,Weak
+108,Critic_rating,Trailer_views,Spearman Correlation,0.2665,0.0,Weak
+109,Critic_rating,Time_taken,Spearman Correlation,,,Strong
+110,Critic_rating,Twitter_hastags,Spearman Correlation,0.009,0.8392,Weak
+111,Critic_rating,Avg_age_actors,Spearman Correlation,-0.0452,0.3097,Weak
+112,Critic_rating,Num_multiplex,Spearman Correlation,-0.1973,0.0,Weak
+113,Critic_rating,Collection,Spearman Correlation,0.3347,0.0,Moderate
+114,Critic_rating,Start_Tech_Oscar,Spearman Correlation,-0.0063,0.8876,Weak
+115,Trailer_views,Time_taken,Spearman Correlation,,,Strong
+116,Trailer_views,Twitter_hastags,Spearman Correlation,0.0655,0.1411,Weak
+117,Trailer_views,Avg_age_actors,Spearman Correlation,-0.0414,0.3527,Weak
+118,Trailer_views,Num_multiplex,Spearman Correlation,-0.5901,0.0,Moderate
+119,Trailer_views,Collection,Spearman Correlation,0.8274,0.0,Strong
+120,Trailer_views,Start_Tech_Oscar,Spearman Correlation,-0.0254,0.5692,Weak
+121,Time_taken,Twitter_hastags,Spearman Correlation,,,Strong
+122,Time_taken,Avg_age_actors,Spearman Correlation,,,Strong
+123,Time_taken,Num_multiplex,Spearman Correlation,,,Strong
+124,Time_taken,Collection,Spearman Correlation,,,Strong
+125,Time_taken,Start_Tech_Oscar,Spearman Correlation,,,Strong
+126,Twitter_hastags,Avg_age_actors,Spearman Correlation,0.0486,0.2756,Weak
+127,Twitter_hastags,Num_multiplex,Spearman Correlation,-0.036,0.4185,Weak
+128,Twitter_hastags,Collection,Spearman Correlation,0.1134,0.0107,Weak
+129,Twitter_hastags,Start_Tech_Oscar,Spearman Correlation,0.0836,0.0602,Weak
+130,Avg_age_actors,Num_multiplex,Spearman Correlation,0.0749,0.0924,Weak
+131,Avg_age_actors,Collection,Spearman Correlation,-0.0487,0.2738,Weak
+132,Avg_age_actors,Start_Tech_Oscar,Spearman Correlation,0.039,0.3814,Weak
+133,Num_multiplex,Collection,Spearman Correlation,-0.5366,0.0,Moderate
+134,Num_multiplex,Start_Tech_Oscar,Spearman Correlation,-0.016,0.7202,Weak
+135,Collection,Start_Tech_Oscar,Spearman Correlation,0.077,0.0838,Weak
+136,3D_available,Genre,Chi-Square Test,2.7721,0.4281,Weak
+137,3D_available,Start_Tech_Oscar,Chi-Square Test,2.2297,0.1354,Weak
+138,Genre,Start_Tech_Oscar,Chi-Square Test,3.4175,0.3316,Weak
+139,3D_available,Marketing expense,ANOVA,3.8265,0.051,Weak
+140,3D_available,Production expense,ANOVA,6.8026,0.0094,Strong
+141,3D_available,Multiplex coverage,ANOVA,2.7678,0.0968,Weak
+142,3D_available,Budget,ANOVA,13.8908,0.0002,Strong
+143,3D_available,Movie_length,ANOVA,0.0131,0.9089,Weak
+144,3D_available,Lead_ Actor_Rating,ANOVA,0.3205,0.5716,Weak
+145,3D_available,Lead_Actress_rating,ANOVA,0.2028,0.6527,Weak
+146,3D_available,Director_rating,ANOVA,0.2056,0.6504,Weak
+147,3D_available,Producer_rating,ANOVA,0.2021,0.6532,Weak
+148,3D_available,Critic_rating,ANOVA,0.7771,0.3785,Weak
+149,3D_available,Trailer_views,ANOVA,4.1772,0.0415,Strong
+150,3D_available,Time_taken,ANOVA,,,Weak
+151,3D_available,Twitter_hastags,ANOVA,2.2058,0.1381,Weak
+152,3D_available,Avg_age_actors,ANOVA,0.093,0.7606,Weak
+153,3D_available,Num_multiplex,ANOVA,1.3803,0.2406,Weak
+154,3D_available,Collection,ANOVA,17.437,0.0,Strong
+155,3D_available,Start_Tech_Oscar,ANOVA,2.5083,0.1139,Weak
+156,Genre,Marketing expense,ANOVA,0.7545,0.5201,Weak
+157,Genre,Production expense,ANOVA,2.4385,0.0638,Weak
+158,Genre,Multiplex coverage,ANOVA,1.0228,0.3821,Weak
+159,Genre,Budget,ANOVA,0.5697,0.6352,Weak
+160,Genre,Movie_length,ANOVA,1.8608,0.1353,Weak
+161,Genre,Lead_ Actor_Rating,ANOVA,0.5789,0.6291,Weak
+162,Genre,Lead_Actress_rating,ANOVA,0.6474,0.5849,Weak
+163,Genre,Director_rating,ANOVA,0.6001,0.6152,Weak
+164,Genre,Producer_rating,ANOVA,0.5964,0.6176,Weak
+165,Genre,Critic_rating,ANOVA,0.6254,0.5988,Weak
+166,Genre,Trailer_views,ANOVA,2.6615,0.0475,Strong
+167,Genre,Time_taken,ANOVA,,,Weak
+168,Genre,Twitter_hastags,ANOVA,0.69,0.5585,Weak
+169,Genre,Avg_age_actors,ANOVA,2.0283,0.109,Weak
+170,Genre,Num_multiplex,ANOVA,1.0352,0.3766,Weak
+171,Genre,Collection,ANOVA,1.6425,0.1786,Weak
+172,Genre,Start_Tech_Oscar,ANOVA,1.1378,0.3333,Weak
+173,Start_Tech_Oscar,Marketing expense,ANOVA,0.0907,0.7634,Weak
+174,Start_Tech_Oscar,Production expense,ANOVA,0.3003,0.5839,Weak
+175,Start_Tech_Oscar,Multiplex coverage,ANOVA,0.0081,0.9282,Weak
+176,Start_Tech_Oscar,Budget,ANOVA,0.3717,0.5423,Weak
+177,Start_Tech_Oscar,Movie_length,ANOVA,0.1338,0.7147,Weak
+178,Start_Tech_Oscar,Lead_ Actor_Rating,ANOVA,0.6291,0.4281,Weak
+179,Start_Tech_Oscar,Lead_Actress_rating,ANOVA,0.8221,0.365,Weak
+180,Start_Tech_Oscar,Director_rating,ANOVA,0.6456,0.4221,Weak
+181,Start_Tech_Oscar,Producer_rating,ANOVA,0.9604,0.3275,Weak
+182,Start_Tech_Oscar,Critic_rating,ANOVA,0.0006,0.9806,Weak
+183,Start_Tech_Oscar,Trailer_views,ANOVA,2.9112,0.0886,Weak
+184,Start_Tech_Oscar,Time_taken,ANOVA,,,Weak
+185,Start_Tech_Oscar,Twitter_hastags,ANOVA,3.0323,0.0822,Weak
+186,Start_Tech_Oscar,Avg_age_actors,ANOVA,0.8313,0.3623,Weak
+187,Start_Tech_Oscar,Num_multiplex,ANOVA,0.0119,0.9132,Weak
+188,Start_Tech_Oscar,Collection,ANOVA,12.3572,0.0005,Strong
+189,Start_Tech_Oscar,Start_Tech_Oscar,ANOVA,inf,0.0,Strong
